@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-24 17:24:20 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `a5db96af084f5082aeca301465d60facfd2f87102f91cd7fb5617595b3c2701c`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-24 17:24:14 UTC** (signed by DigiCert, serial `0xD4AF75C91ED91AB3FCE6C05EDC81A587`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-24 17:24 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981465 at 2026-12-24 19:41:33 UTC** (block hash `00000000000000000000179a2d1d02e6c9ca0e9400369f1efb7e00ba7d653a11`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `a5db96af084f5082aeca301465d60facfd2f87102f91cd7fb5617595b3c2701c`) at **`2026-12-24 17:24:14 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `integral_mumford_tate_arithmetic_brauer_groups_v2.pdf.tsr` certifies `integral_mumford_tate_arithmetic_brauer_groups_v2.pdf` (SHA-256 `a8260e331be3dce8b865aa972eb40068ee20c6eefe198ea827d92502d3175da6`) at **`2026-12-24 17:24:14 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `a5db96af084f5082aeca301465d60facfd2f87102f91cd7fb5617595b3c2701c`) — **Pending Bitcoin confirmation — submitted 2026-12-24 17:24 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `integral_mumford_tate_arithmetic_brauer_groups_v2.pdf.ots` certifies `integral_mumford_tate_arithmetic_brauer_groups_v2.pdf` (SHA-256 `a8260e331be3dce8b865aa972eb40068ee20c6eefe198ea827d92502d3175da6`) — **Pending Bitcoin confirmation — submitted 2026-12-24 17:24 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `a5db96af084f5082aeca301465d60facfd2f87102f91cd7fb5617595b3c2701c`) — **Confirmed in Bitcoin block #981465 at `2026-12-24 19:41:33 UTC`** (block `00000000000000000000179a2d1d02e6c9ca0e9400369f1efb7e00ba7d653a11`).
+- **OpenTimestamps (`.ots`):** `integral_mumford_tate_arithmetic_brauer_groups_v2.pdf.ots` certifies `integral_mumford_tate_arithmetic_brauer_groups_v2.pdf` (SHA-256 `a8260e331be3dce8b865aa972eb40068ee20c6eefe198ea827d92502d3175da6`) — **Confirmed in Bitcoin block #981465 at `2026-12-24 19:41:33 UTC`** (block `00000000000000000000179a2d1d02e6c9ca0e9400369f1efb7e00ba7d653a11`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://zenodo.org/records/25607923
