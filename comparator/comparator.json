@@ -1,0 +1,35 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "IntegralMTBrauer",
+  "definition_names": [],
+  "theorem_names": [
+    "IntegralMTBrauer.thm_1_1_on_foundations",
+    "IntegralMTBrauer.thm_1_2_1_on_foundations",
+    "IntegralMTBrauer.thm_1_2_2_on_foundations",
+    "IntegralMTBrauer.lem_3_1_on_foundations",
+    "IntegralMTBrauer.lem_3_1_gauss_different_bound",
+    "IntegralMTBrauer.prop_3_2_marked_radius",
+    "IntegralMTBrauer.thm_3_3_simultaneous_residues",
+    "IntegralMTBrauer.thm_3_3_1_column_arrows",
+    "IntegralMTBrauer.thm_3_3_2_row_arrows_cold",
+    "IntegralMTBrauer.lem_4_1_stable_kernel",
+    "IntegralMTBrauer.prop_4_2_residual_equations",
+    "IntegralMTBrauer.sec_5_integral_index_from_residual_equations",
+    "IntegralMTBrauer.thm_1_1_1_integral_mumford_tate_local_index",
+    "IntegralMTBrauer.thm_1_1_2_residual_equations",
+    "IntegralMTBrauer.thm_1_1_3_residual_semisimplicity",
+    "IntegralMTBrauer.thm_1_1_integral_mumford_tate_combined",
+    "IntegralMTBrauer.thm_1_2_1_geometric_brauer_finiteness",
+    "IntegralMTBrauer.thm_1_2_2_arithmetic_brauer_finiteness",
+    "IntegralMTBrauer.lem_8_1_tame_action",
+    "IntegralMTBrauer.lem_9_1_mixed_refine",
+    "IntegralMTBrauer.lem_9_2_extra_prime_restriction",
+    "IntegralMTBrauer.nonvacuity_witnesses"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}
